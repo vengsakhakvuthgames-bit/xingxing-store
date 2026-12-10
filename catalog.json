@@ -28,6 +28,26 @@
         "sha256": "d54d6a259058bd5087836278c27f8e35f77f10c58785545a50511149e9ca728b",
         "encrypted": true
       }
+    },
+    {
+      "id": "robloxmuliti-account",
+      "name": "RobloxMuliti Account",
+      "version": "1.0.0",
+      "category": "ឧបករណ៍",
+      "buy": 10,
+      "plans": [],
+      "icon": "📦",
+      "color": "#ff0000",
+      "description": "RobloxMuliti Account ជាកម្មវិធីលេង Roblox បានច្រើនក្នុងពេលតែមួយ",
+      "entry": "bin/Debug/net9.0/RobloxMultiManagerCS.exe",
+      "paid": true,
+      "price": 1,
+      "download": {
+        "url": "https://github.com/vengsakhakvuthgames-bit/xingxing-store/releases/download/files/robloxmuliti-account-1.0.0.zip.enc",
+        "size": 198850,
+        "sha256": "767ec6019e4a59caf7ad51ba89eb11df4db6bcd8a68eeb8f28dbc422f205b8c6",
+        "encrypted": true
+      }
     }
   ]
 }
