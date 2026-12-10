@@ -1,0 +1,20 @@
+{
+  "apps": [
+    {
+      "id": "mat-translator",
+      "name": "MAT Translator",
+      "version": "1.0.1",
+      "category": "ឧបករណ៍",
+      "price": 0,
+      "icon": "📦",
+      "color": "#2d5b8a",
+      "description": "",
+      "entry": "MAT Translator.exe",
+      "download": {
+        "url": "https://github.com/vengsakhakvuthgames-bit/xingxing-store/releases/download/files/mat-translator-1.0.1.zip",
+        "size": 113841252,
+        "sha256": "c95a69351fd638a6ab68d3637e5709318c25ccd7c54fe94abcb348394e2ee983"
+      }
+    }
+  ]
+}
