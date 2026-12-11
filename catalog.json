@@ -56,7 +56,7 @@
     {
       "id": "xingxingautoclicker",
       "name": "XingXingAutoClicker",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "ឧបករណ៍",
       "buy": 10,
       "plans": [],
@@ -69,7 +69,7 @@
       "paid": true,
       "price": 1,
       "download": {
-        "url": "https://github.com/vengsakhakvuthgames-bit/xingxing-store/releases/download/files/xingxingautoclicker-1.0.1.zip.enc",
+        "url": "https://github.com/vengsakhakvuthgames-bit/xingxing-store/releases/download/files/xingxingautoclicker-1.0.2.zip.enc",
         "size": 790176,
         "sha256": "75ea21121442c95d87ca6f1e3d056ee314071a7d841be7e15aaa60d700ea3729",
         "encrypted": true
